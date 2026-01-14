@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">NotePad965</string>
+
+    <string name="new_note">New note</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="more">More</string>
+    <string name="start_typing">Start typing…</string>
+
+    <string name="confirm_delete">Delete this note?</string>
+    <string name="delete">Delete</string>
+    <string name="delete_note_title">Delete note</string>
+    <string name="delete_note_message">This note will be permanently deleted.</string>
+
+</resources>
